@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outfit Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- CDN Link for Anime.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <!-- CDN Link for TinyColor.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tinycolor/1.4.2/tinycolor.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Outfit Generator</h1>
+
+        <!-- Occasion Input -->
+        <div class="input-group">
+            <label for="occasion">Occasion:</label>
+            <input type="text" id="occasion" placeholder="e.g., Party, Work, Casual, Wedding">
+        </div>
+
+        <!-- Gender Selection -->
+        <div class="input-group">
+            <label>Gender:</label>
+            <div class="button-group">
+                <button class="gender-btn" data-gender="male">Male</button>
+                <button class="gender-btn" data-gender="female">Female</button>
+            </div>
+        </div>
+
+        <!-- Weather Selection -->
+        <div class="input-group">
+            <label>Weather:</label>
+            <div class="button-group">
+                <button class="weather-btn" data-weather="hot">Hot</button>
+                <button class="weather-btn" data-weather="cold">Cold</button>
+                <button class="weather-btn" data-weather="rainy">Rainy</button>
+                <button class="weather-btn" data-weather="dry">Dry</button>
+            </div>
+        </div>
+
+        <!-- Style Selection -->
+        <div class="input-group">
+            <label>Style:</label>
+            <div class="button-group">
+                <button class="style-btn" data-style="formal">Formal</button>
+                <button class="style-btn" data-style="classic">Classic</button>
+                <button class="style-btn" data-style="streetwear">Streetwear</button>
+                <button class="style-btn" data-style="comfy">Comfy</button>
+                <button class="style-btn" data-style="bohemian">Bohemian</button>
+            </div>
+        </div>
+
+        <!-- Generate Outfit Button -->
+        <button id="generate-outfit-btn" class="glow-button">Generate Outfit</button>
+
+        <!-- Outfit Suggestion Display -->
+        <div id="outfit-suggestion" class="outfit-display">
+            <h2>Your Outfit:</h2>
+            <div id="outfit-details">
+                <!-- Outfit details will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>```
+

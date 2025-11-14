@@ -1,0 +1,196 @@
+/* Basic styling for body and container */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top instead of center vertically */
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f7f3f0; /* Soft pastel background */
+    color: #4a4a4a;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: background-color 0.5s ease-in-out; /* Smooth background color change */
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 20px; /* Rounded corners for the main container */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1 {
+    color: #6a5acd; /* Pastel purple */
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #6a5acd; /* Pastel purple */
+    margin-top: 20px;
+    font-size: 1.8em;
+}
+
+/* Input group styling */
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #888;
+    font-size: 1.1em;
+}
+
+/* Text input styling */
+#occasion {
+    width: calc(100% - 20px);
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px; /* Rounded corners */
+    font-size: 1em;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+#occasion:focus {
+    border-color: #a29bfe; /* Pastel blue focus */
+    box-shadow: 0 0 8px rgba(162, 155, 254, 0.4);
+    outline: none;
+}
+
+/* Button group styling */
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center; /* Center buttons horizontally */
+}
+
+/* General button styling */
+.gender-btn,
+.weather-btn,
+.style-btn,
+#generate-outfit-btn {
+    flex: 1; /* Allow buttons to grow */
+    min-width: 100px; /* Minimum width for buttons */
+    padding: 12px 20px;
+    border: none;
+    border-radius: 15px; /* More rounded corners for buttons */
+    background-color: #e0e0e0; /* Light gray pastel */
+    color: #555;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile Webkit */
+    position: relative;
+    overflow: hidden; /* For glow effect */
+}
+
+/* Active/selected button state */
+.gender-btn.active,
+.weather-btn.active,
+.style-btn.active {
+    background-color: #a29bfe; /* Pastel blue */
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(162, 155, 254, 0.4);
+}
+
+/* Glowy hover effect */
+.gender-btn:hover,
+.weather-btn:hover,
+.style-btn:hover,
+.glow-button:hover {
+    background-color: #b2c2ff; /* Slightly brighter pastel blue on hover */
+    color: #fff;
+    box-shadow: 0 5px 20px rgba(178, 194, 255, 0.6);
+    transform: translateY(-2px); /* Slight lift effect */
+    -webkit-transform: translateY(-2px); /* Webkit prefix */
+}
+
+/* Specific glow for generate button */
+#generate-outfit-btn {
+    background-color: #ff9ff3; /* Pastel pink */
+    color: #fff;
+    margin-top: 30px;
+    width: 100%;
+    max-width: 250px;
+    font-size: 1.2em;
+    box-shadow: 0 5px 15px rgba(255, 159, 243, 0.4);
+}
+
+#generate-outfit-btn:hover {
+    background-color: #ff79e4; /* Brighter pink on hover */
+    box-shadow: 0 8px 25px rgba(255, 121, 228, 0.6);
+}
+
+/* Outfit display styling */
+.outfit-display {
+    background-color: #f0f8ff; /* Light blue pastel */
+    padding: 25px;
+    border-radius: 15px; /* Rounded corners */
+    margin-top: 40px;
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.05);
+    min-height: 150px; /* Ensure it has some height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: background-color 0.5s ease-in-out;
+}
+
+#outfit-details p {
+    font-size: 1.3em;
+    margin: 8px 0;
+    color: #6a5acd; /* Consistent pastel purple */
+    font-weight: 500;
+}
+
+button, input[type="text"] {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .input-group label {
+        font-size: 1em;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .gender-btn,
+    .weather-btn,
+    .style-btn,
+    #generate-outfit-btn {
+        width: 100%;
+        max-width: none; /* Remove max-width on smaller screens */
+    }
+
+    #generate-outfit-btn {
+        font-size: 1.1em;
+    }
+
+    #outfit-details p {
+        font-size: 1.1em;
+    }
+}
